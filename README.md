@@ -216,6 +216,8 @@ A curated list of open-source applications built with **Rust**. This list focuse
 
 - [Kellnr](https://github.com/kellnr/kellnr) - A self-hosted private registry for Rust crates, with a web interface and package management.
 
+- [kwant](https://github.com/alexsergivan/kwant) - An open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary, with SQLite and a web UI.
+
 - [Lemmy](https://github.com/LemmyNet/lemmy) - A federated, self-hostable discussion platform for creating and participating in communities.
 
 - [Quickwit](https://github.com/quickwit-oss/quickwit) - A cloud-native, open-source search engine designed for observability data and large-scale log search.
