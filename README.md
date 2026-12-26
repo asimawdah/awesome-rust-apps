@@ -185,6 +185,8 @@ A curated list of open-source applications built with **Rust**. This list focuse
 
 ## Productivity & Communication
 
+- [DeepL Rust](https://github.com/Piwqust/deepl-rust) - An unofficial desktop client for DeepL translation and DeepL Write that signs in with your own DeepL account, with a Ctrl+C+C popup, document translation, and screen-area OCR.
+
 - [Flectar Mail](https://github.com/flectar/mail) - An offline-first email, calendar, and contacts client focused on speed and native performance.
 
 - [Halloy](https://github.com/squidowl/halloy) - An open-source IRC client written in Rust with a modern desktop interface.
