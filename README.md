@@ -206,6 +206,8 @@ A curated list of open-source applications built with **Rust**. This list focuse
 - [DIYPets](https://github.com/smresponsibilities/diypets) - A cross-platform desktop mascot engine with multi-pet herds, a 2D/SVG pet creator studio, eSheep XML pack support, and an MCP server that lets coding agents trigger pet reactions and create SVG mascots.
 - [Soufflé](https://github.com/damione1/souffle) - A private, on-device meeting transcription and dictation app with local speech recognition and summaries.
 
+- [GIN TONIC AMERICA](https://github.com/ardu01/gin-tonic-america) - Windows launcher and runtime for playing your own copy of an Xbox Series title, tuned for 12 GB graphics cards.
+
 ## Self-Hosted Services & Infrastructure
 
 - [Garage](https://github.com/deuxfleurs-org/garage) - A self-hosted, geo-distributed object store that exposes an S3-compatible API.
