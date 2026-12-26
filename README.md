@@ -133,6 +133,8 @@ A curated list of open-source applications built with **Rust**. This list focuse
 
 ## Desktop & System Applications
 
+- [BoltTorrent](https://github.com/Piwqust/BoltTorrent) - A BitTorrent client for Windows and macOS with an rqbit-based engine, a native GPUI window, and a qBittorrent-compatible Web UI.
+
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - A cross-platform desktop client for managing Mihomo (Clash Meta) proxy configurations.
 
 - [Clickless](https://github.com/smresponsibilities/clickless) - A keyboard-driven pointer controller with nested target grids and Vim-style cursor movement.
