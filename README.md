@@ -220,6 +220,8 @@ A curated list of open-source applications built with **Rust**. This list focuse
 
 - [Hyperswitch](https://github.com/juspay/hyperswitch) - An open-source payments platform for orchestrating payment, payout, fraud, and reconciliation services.
 
+- [Kaeso](https://github.com/logicplanes/kaeso) - A self-hosted AI gateway that accepts OpenAI, Anthropic and Gemini SDK calls, applies budgets, and stores request logs.
+
 - [Kellnr](https://github.com/kellnr/kellnr) - A self-hosted private registry for Rust crates, with a web interface and package management.
 
 - [kwant](https://github.com/alexsergivan/kwant) - An open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary, with SQLite and a web UI.
