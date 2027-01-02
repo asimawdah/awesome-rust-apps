@@ -133,6 +133,8 @@ A curated list of open-source applications built with **Rust**. This list focuse
 
 ## Desktop & System Applications
 
+- [BiliKino](https://github.com/LexianLix/BiliKino) - A third-party Bilibili desktop client for Windows built with Rust and Tauri v2, with a liquid-glass UI, ad-free playback, anti-PCDN protection, AI bandwidth saving, multi-screen live streams, and music rooms.
+
 - [BoltTorrent](https://github.com/Piwqust/BoltTorrent) - A BitTorrent client for Windows and macOS with an rqbit-based engine, a native GPUI window, and a qBittorrent-compatible Web UI.
 
 - [BudsBar](https://github.com/megatocha/BudsBar) - A Windows 11 taskbar widget that shows the charge of Bluetooth headphones and the listening time left.
